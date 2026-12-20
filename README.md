@@ -22,7 +22,7 @@ A 4-person team project: AI sitcom Reels about students returning to college aft
 
 <br>
 
-## Projects
+## Engineering Projects
 
 **webcam-teach-robot** · [Read more (Korean)](https://kheechan04.github.io/webcam-teach-robot/) · [Code](https://github.com/kheechan04/webcam-teach-robot)\
 A personal research project: teaching a simulated robot arm (SO-101) from webcam hand demonstrations, and measuring how much the webcam's depth error hurts imitation learning.\
