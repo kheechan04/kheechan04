@@ -14,11 +14,15 @@ Feel free to reach out at khchan04@naver.com. If you want the full story behind 
 
 <br>
 
-## Projects
+## AI Content
 
 **Bokhak Oppas (복학생오빠들)** · Sep–Dec 2026 · [Read more (Korean)](https://kheechan04.github.io/ai-shorts-monetization/) · [Code](https://github.com/kheechan04/bokhak-oppas-pipeline) · [Instagram](https://www.instagram.com/bokhak_oppas/)\
 A 4-person team project: AI sitcom Reels about students returning to college after military service. I planned and led it, and built the pipeline, so a single script file turns into a finished Reel with narration, speech bubbles, sound effects and edits. We published 12 Reels, and after reworking the format based on the metrics, our best one reached about 49K views, more than 12 times our first episode.\
 <sub>Gemini · Higgsfield (Kling) · Google TTS · Python · FFmpeg</sub>
+
+<br>
+
+## Projects
 
 **webcam-teach-robot** · [Read more (Korean)](https://kheechan04.github.io/webcam-teach-robot/) · [Code](https://github.com/kheechan04/webcam-teach-robot)\
 A personal research project: teaching a simulated robot arm (SO-101) from webcam hand demonstrations, and measuring how much the webcam's depth error hurts imitation learning.\
