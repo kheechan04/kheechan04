@@ -6,7 +6,7 @@ These days I'm really into what AI can do with just a webcam and a mic. So far t
 
 I also led a 4-person team that ran an AI-made Reels channel for four months. I picked the right AI for each job and built a pipeline that turns one script file into a finished video. We kept reworking the format based on real viewer data. It taught me that building something is only half the work; the other half is watching how people actually respond and fixing what doesn't land.
 
-I've also gotten curious about physical AI after taking part in a robot-arm competition, and I'm learning more about it now.
+I've gotten curious about physical AI after taking part in a robot-arm competition, and I'm learning more about it now.
 
 More than anything, I want to build things that genuinely help people. Not just fun to try, but something someone actually needs.
 
